@@ -1,0 +1,26 @@
+# Competition data, predictions and fitted models
+/data/
+/outputs/
+*.csv
+*.csv.gz
+*.parquet
+*.zip
+*.joblib
+*.pkl
+
+# Local environments and credentials
+.venv/
+venv/
+.env
+.env.*
+kaggle.json
+.kaggle/
+
+# Python, Jupyter and editors
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store

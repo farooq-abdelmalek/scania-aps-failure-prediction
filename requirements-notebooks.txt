@@ -1,0 +1,4 @@
+-r requirements.txt
+matplotlib==3.10.8
+xgboost==3.4.1
+jupyterlab>=4,<5
